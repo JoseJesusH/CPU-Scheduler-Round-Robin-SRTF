@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific - Results
+*.tsv
+!ejemplo_*.tsv
+*.log
+data/
+resultados/
+*.png
+*.jpg
+*.pdf
+
+# Study and Development Guides (not for repo)
+GUIA_*.md
+RESUMEN_PROYECTO.md
+CONFIGURACION.md
+EJEMPLOS.md
+COMANDOS_VERIFICACION.md
+INICIO_RAPIDO.md
+COMANDOS_RAPIDOS.md
+TODO_COMPAÑERO.md
+PROYECTO_COMPLETO.md
+RESUMEN_IMPLEMENTACIONES.md
+
+# Helper scripts (not for repo)
+GENERAR_CAPTURAS.sh
+VERIFICACION.sh
+VERIFICAR_INSTALACION.sh
+SETUP_COMPLETO.sh
+EJECUTAR.sh
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
